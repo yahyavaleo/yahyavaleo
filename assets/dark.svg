@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1134" height="490" viewBox="0 0 1134 490" font-family="&#x27;Lucida Console&#x27;, Consolas, &#x27;Courier New&#x27;, monospace" font-size="16px">
+  <style>
+    text, tspan { white-space: pre; }
+    .key { fill: #ffa657; }
+    .value { fill: #a5d6ff; }
+    .dim { fill: #616e7f; }
+    .add { fill: #3fb950; }
+    .del { fill: #f85149; }
+  </style>
+  <rect width="1134" height="490" rx="15" fill="#161b22"/>
+  <text fill="#c9d1d9">
+    <tspan x="15" y="30">          a8 i;;;;;;;I&gt;- il&gt;)Y</tspan>
+    <tspan x="15" y="50">        i;;;;;         ;;;   ;~~1</tspan>
+    <tspan x="15" y="70">   /;;;;;                       ;;;;;l</tspan>
+    <tspan x="15" y="90">  ;;                                 ;;{</tspan>
+    <tspan x="15" y="110">  ;;                  .               ;z</tspan>
+    <tspan x="15" y="130">   ;      `&quot;^^;&lt;{truvcvnrj|{_l`       \</tspan>
+    <tspan x="15" y="150">   f;    ;)jrf(/vC0ZmwwZwpqZQJu/!   ;;L</tspan>
+    <tspan x="15" y="170">    ;;  `|YJx1[_[tJqo&amp;WMkmJuvvQqY!  ;</tspan>
+    <tspan x="15" y="190">     ;  IUQv\11?~!I-Xh#Z1l;&gt;?1\cbU ;i</tspan>
+    <tspan x="15" y="210">     U  .c0Jx[}{I)(/UpadX\[:1)/Qaw^;</tspan>
+    <tspan x="15" y="230">     tx(:fZdkbpm0ZqmmhMMhkbmZph#%o_xJ</tspan>
+    <tspan x="15" y="250">      X|}]Qa*W88%WbL/|UzfZ*B$$$$@#\Uo</tspan>
+    <tspan x="15" y="270">       U/&#x27;1Oh***kOv)ll[{&lt;[cZ*%B@%w~C</tspan>
+    <tspan x="15" y="290">        L+;~rQwL~   ^+{)-,   jao0~I</tspan>
+    <tspan x="15" y="310">          {;^&gt;[\ii/rnt||fcv/l+\]:;</tspan>
+    <tspan x="15" y="330">           ];    `[(}l &#x27;;[\-^ ^;;?</tspan>
+    <tspan x="15" y="350">            /I                 ;</tspan>
+    <tspan x="15" y="370">            mvr}I           &#x27;&gt;jp</tspan>
+    <tspan x="15" y="390">            OJCCXr1+I&quot;`^:i}XQZqM</tspan>
+    <tspan x="15" y="410">         ;;-xJLQ0mZQUcuxxvUOqbdb&amp;</tspan>
+    <tspan x="15" y="430">     ;;;;;  &#x27;|CQL0mdpwO0OOwkobqho**0_;</tspan>
+    <tspan x="15" y="450">;;;;;;         +nC0qh*hpba##*oM#*W%@q;;;;;;</tspan>
+    <tspan x="15" y="470">;                 ~Xa8$$$$$$$8MM8$$$$l    ;;;;;</tspan>
+  </text>
+  <text fill="#c9d1d9">
+    <tspan x="485" y="30">yahya@mateen <tspan class="dim">—————————————————————————————————————————————————————</tspan></tspan>
+    <tspan x="485" y="50"><tspan class="dim">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dim"> ............................ </tspan><tspan class="value">26 years, 5 months, 20 days</tspan></tspan>
+    <tspan x="485" y="70"><tspan class="dim">. </tspan><tspan class="key">OS</tspan>:<tspan class="dim"> ................................... </tspan><tspan class="value">Windows 11, Ubuntu (WSL)</tspan></tspan>
+    <tspan x="485" y="90"><tspan class="dim">. </tspan><tspan class="key">Host</tspan>:<tspan class="dim"> ................................................. </tspan><tspan class="value">NY Logit</tspan></tspan>
+    <tspan x="485" y="110"><tspan class="dim">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="dim"> ................................................ </tspan><tspan class="value">Founder</tspan></tspan>
+    <tspan x="485" y="130"><tspan class="dim">. </tspan><tspan class="key">IDE</tspan>:<tspan class="dim"> ...................................... </tspan><tspan class="value">VS Code, Claude Code</tspan></tspan>
+    <tspan x="485" y="150"><tspan class="dim">. </tspan></tspan>
+    <tspan x="485" y="170"><tspan class="dim">. </tspan><tspan class="key">Languages</tspan><tspan class="dim">.</tspan><tspan class="key">Programming</tspan>:<tspan class="dim"> ................. </tspan><tspan class="value">Python, TypeScript, SQL</tspan></tspan>
+    <tspan x="485" y="190"><tspan class="dim">. </tspan><tspan class="key">Languages</tspan><tspan class="dim">.</tspan><tspan class="key">Frameworks</tspan>:<tspan class="dim"> .. </tspan><tspan class="value">FastAPI, Next.js, LangChain, Google ADK</tspan></tspan>
+    <tspan x="485" y="210"><tspan class="dim">. </tspan><tspan class="key">Languages</tspan><tspan class="dim">.</tspan><tspan class="key">Models</tspan>:<tspan class="dim"> ....................... </tspan><tspan class="value">Claude, OpenAI, Gemini</tspan></tspan>
+    <tspan x="485" y="230"><tspan class="dim">. </tspan><tspan class="key">Languages</tspan><tspan class="dim">.</tspan><tspan class="key">Real</tspan>:<tspan class="dim"> .................................. </tspan><tspan class="value">English, Urdu</tspan></tspan>
+    <tspan x="485" y="250"><tspan class="dim">. </tspan></tspan>
+    <tspan x="485" y="270"><tspan class="dim">. </tspan><tspan class="key">Products</tspan>:<tspan class="dim"> .......... </tspan><tspan class="value">GTM AI, Sales AI, HiringScout, CallingScout</tspan></tspan>
+    <tspan x="485" y="290"></tspan>
+    <tspan x="485" y="310">- Contact <tspan class="dim">————————————————————————————————————————————————————————</tspan></tspan>
+    <tspan x="485" y="330"><tspan class="dim">. </tspan><tspan class="key">Website</tspan>:<tspan class="dim"> ........................................... </tspan><tspan class="value">nylogit.com</tspan></tspan>
+    <tspan x="485" y="350"><tspan class="dim">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="dim"> .......................................... </tspan><tspan class="value">yahyamateen</tspan></tspan>
+    <tspan x="485" y="370"><tspan class="dim">. </tspan><tspan class="key">Substack</tspan>:<tspan class="dim"> ............................. </tspan><tspan class="value">yahyamateen.substack.com</tspan></tspan>
+    <tspan x="485" y="390"></tspan>
+    <tspan x="485" y="410">- GitHub Stats <tspan class="dim">———————————————————————————————————————————————————</tspan></tspan>
+    <tspan x="485" y="430"><tspan class="dim">. </tspan><tspan class="key">Repos</tspan>:<tspan class="dim"> .......... </tspan><tspan class="value">13 {Contributed: 15}</tspan> <tspan class="dim">|</tspan> <tspan class="dim">. </tspan><tspan class="key">Stars</tspan>:<tspan class="dim"> ............ </tspan><tspan class="value">7</tspan></tspan>
+    <tspan x="485" y="450"><tspan class="dim">. </tspan><tspan class="key">Commits</tspan>:<tspan class="dim"> ......................... </tspan><tspan class="value">454</tspan> <tspan class="dim">|</tspan> <tspan class="dim">. </tspan><tspan class="key">Followers</tspan>:<tspan class="dim"> ........ </tspan><tspan class="value">3</tspan></tspan>
+    <tspan x="485" y="470"><tspan class="dim">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="dim"> ............. </tspan><tspan class="value">1,759,294 ( <tspan class="add">1,848,850++</tspan>, <tspan class="del">89,556--</tspan> )</tspan></tspan>
+  </text>
+</svg>
