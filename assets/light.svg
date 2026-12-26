@@ -36,7 +36,7 @@
   </text>
   <text fill="#24292f">
     <tspan x="485" y="30">yahya@mateen <tspan class="dim">—————————————————————————————————————————————————————</tspan></tspan>
-    <tspan x="485" y="50"><tspan class="dim">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dim"> ............................ </tspan><tspan class="value">26 years, 5 months, 26 days</tspan></tspan>
+    <tspan x="485" y="50"><tspan class="dim">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dim"> ............................ </tspan><tspan class="value">26 years, 5 months, 27 days</tspan></tspan>
     <tspan x="485" y="70"><tspan class="dim">. </tspan><tspan class="key">OS</tspan>:<tspan class="dim"> ................................... </tspan><tspan class="value">Windows 11, Ubuntu (WSL)</tspan></tspan>
     <tspan x="485" y="90"><tspan class="dim">. </tspan><tspan class="key">Host</tspan>:<tspan class="dim"> ................................................. </tspan><tspan class="value">NY Logit</tspan></tspan>
     <tspan x="485" y="110"><tspan class="dim">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="dim"> ................................................ </tspan><tspan class="value">Founder</tspan></tspan>
@@ -56,7 +56,7 @@
     <tspan x="485" y="390"></tspan>
     <tspan x="485" y="410">- GitHub Stats <tspan class="dim">———————————————————————————————————————————————————</tspan></tspan>
     <tspan x="485" y="430"><tspan class="dim">. </tspan><tspan class="key">Repos</tspan>:<tspan class="dim"> .......... </tspan><tspan class="value">13 {Contributed: 15}</tspan> <tspan class="dim">|</tspan> <tspan class="dim">. </tspan><tspan class="key">Stars</tspan>:<tspan class="dim"> ............ </tspan><tspan class="value">7</tspan></tspan>
-    <tspan x="485" y="450"><tspan class="dim">. </tspan><tspan class="key">Commits</tspan>:<tspan class="dim"> ......................... </tspan><tspan class="value">458</tspan> <tspan class="dim">|</tspan> <tspan class="dim">. </tspan><tspan class="key">Followers</tspan>:<tspan class="dim"> ........ </tspan><tspan class="value">3</tspan></tspan>
-    <tspan x="485" y="470"><tspan class="dim">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="dim"> ............. </tspan><tspan class="value">1,814,190 ( <tspan class="add">1,904,182++</tspan>, <tspan class="del">89,992--</tspan> )</tspan></tspan>
+    <tspan x="485" y="450"><tspan class="dim">. </tspan><tspan class="key">Commits</tspan>:<tspan class="dim"> ......................... </tspan><tspan class="value">462</tspan> <tspan class="dim">|</tspan> <tspan class="dim">. </tspan><tspan class="key">Followers</tspan>:<tspan class="dim"> ........ </tspan><tspan class="value">3</tspan></tspan>
+    <tspan x="485" y="470"><tspan class="dim">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="dim"> ............. </tspan><tspan class="value">1,814,574 ( <tspan class="add">1,906,138++</tspan>, <tspan class="del">91,564--</tspan> )</tspan></tspan>
   </text>
 </svg>
